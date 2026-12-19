@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Santa's Gifting List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Santa's Gifting List</h1>
+<p>Manage your gifting list by collecting requests and organizing them!</p>
+
+<!-- Form for Collecting Gift Requests -->
+<section id="gift-form-section">
+    <h2>Gift Request Form</h2>
+    <form id="gift-form">
+        <label for="kid-name">Kid's Name:</label>
+        <input type="text" id="kid-name" placeholder="Enter kid's name">
+
+        <label for="kids-area">Kid's Area:</label>
+        <input type="text" id="kids-area" placeholder="Enter kid's area">
+
+        <label for="gift-request">Gift Request:</label>
+        <input type="text" id="gift-request" placeholder="Enter the requested gift">
+
+        <label for="gift-price">Gift Price:</label>
+        <input type="number" id="gift-price" placeholder="Enter gift price (max 1000 SCC)" max="1000">
+
+        <fieldset>
+            <legend>Naughty or Nice:</legend>
+            <label>
+                <input type="radio" name="behavior" value="Nice"> Nice
+            </label>
+            <label>
+                <input type="radio" name="behavior" value="Naughty"> Naughty
+            </label>
+        </fieldset>
+
+        <button type="submit">Add to List</button>
+        <p id="error-message" style="color: red;"></p>
+    </form>
+</section>
+
+<!-- Gifting List -->
+<section id="gift-list-section">
+    <h2>Gifting List</h2>
+    <ul id="gift-list">
+        <!-- List items will be dynamically added here -->
+    </ul>
+</section>
+
+<script src="index.js"></script>
+</body>
+</html>

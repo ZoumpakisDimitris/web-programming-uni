@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Magic Area Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Simple Magic Area Calculator</h1>
+<p>Calculate the area of mystical shapes!</p>
+
+<!-- Buttons to Trigger Calculations -->
+<div id="shape-buttons">
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.redd.it%2Fz1jhobl4z7n51.jpg&f=1&nofb=1&ipt=b2274ef98176fb6d2ddd79c0b9f650ca6e97495d1f885421423dd15114f785be&ipo=images" alt="Mystical Garden" width="120" height="120">
+    <h3>Mystical Garden</h3>
+    <button onclick="calculateSquareArea(10)">Calculate the area of the garden square</button>
+
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstaticg.sportskeeda.com%2Feditor%2F2022%2F02%2F6f219-16449618989691-1920.jpg&f=1&nofb=1&ipt=d5c166dfd3e528da6738d72f0b1fa22986efe38318ccede7cbc4689443f48390&ipo=images" alt="Wizard Tower" width="120" height="120">
+    <h3>Wizard Tower</h3>
+    <button onclick="calculateRectangleArea(8, 12)">Calculate the area of the tower's rectangular base</button>
+
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fw0.peakpx.com%2Fwallpaper%2F313%2F723%2FHD-wallpaper-enchanted-lake-lakes-holidays-colors-love-four-seasons-northern-light-attractions-in-dreams-xmas-and-new-year-winter-rainbows-fantasy-snow.jpg&f=1&nofb=1&ipt=47889b8acc3ad0db1d5c225312e8e68521614cecd17a548a7a78a9b1c583b003&ipo=images" alt="Enchanted Lake" width="120" height="120">
+    <h3>Enchanted Lake</h3>
+    <button onclick="calculateCircleArea(7)">Calculate the area of the circular lake</button>
+
+    <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages-wixmp-ed30a86b8c4ca887773594c2.wixmp.com%2Ff%2F59775f2c-7029-430e-9843-ec0cdd418408%2Fdfn34mj-82492d34-ec23-47f8-a778-e3aafb8dff9f.png%3Ftoken%3DeyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzU5Nzc1ZjJjLTcwMjktNDMwZS05ODQzLWVjMGNkZDQxODQwOFwvZGZuMzRtai04MjQ5MmQzNC1lYzIzLTQ3ZjgtYTc3OC1lM2FhZmI4ZGZmOWYucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.uYkLyoXFeySdxCrGWEa_wlyyPkq8L1F8HRFQOHibZp8&f=1&nofb=1&ipt=e979876a6e67511c17bd9505f9df43dcf33507a6815fd18cee199d9bd1ca7b28&ipo=images" alt="Dragon Cave" width="120" height="120">
+    <h3>Dragon Cave</h3>
+    <button onclick="calculateTriangleArea(5, 10)">Calculate the area of the triangular cave entrance</button>
+</div>
+
+<!-- Result Display -->
+<div id="result-display">
+    <p id="result">Your magical area calculation will appear here...</p>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
